@@ -16,3 +16,6 @@ OutputStream outputStream = DockerRestFileUpload.uploadFile("http://localhost:42
 			outputStream.close();
 		}
 ```
+
+Upload is implemented via docker exec and exec/start commands. This library basically emulates
+```docker run -i ubuntu /bin/bash -c 'cat > file' < file``` behavioral, so it requires `bash` and `cat` to be available inside container.
