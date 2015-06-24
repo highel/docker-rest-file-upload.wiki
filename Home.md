@@ -18,7 +18,7 @@ OutputStream outputStream = DockerRestFileUpload.uploadFile("http://localhost:42
 ```
 
 Upload is implemented via docker exec and exec/start commands. This library basically emulates
-```docker run -i ubuntu /bin/bash -c 'cat > file' < file``` behavior, so it requires `bash` and `cat` to be available inside container.
+```docker exec -i ubuntu /bin/bash -c 'cat > file' < file``` behaviour, so it requires `bash` and `cat` to be available inside container.
 
 Based on the HttpHijack class by Nick (missedone) Tan: https://gist.github.com/missedone/76517e618486db746056
 and answer on StackOverlow http://stackoverflow.com/a/24167546/241986
